@@ -1,0 +1,27 @@
+# LaTeX temporary/auxiliary files
+*.aux
+*.log
+*.toc
+*.fls
+*.lof
+*.lot
+
+# PDF/DVI output - usually a bad idea to keep this in Git
+*.pdf
+*.dvi
+
+# Latexmk
+*.fdb_latexmk
+
+# SyncTeX
+*.synctex.gz
+
+# LaTeX Beamer
+*.snm
+*.vrb
+*.nav
+*.out
+
+# BibTeX
+*.bbl
+*.blg
