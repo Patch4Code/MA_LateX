@@ -5,16 +5,25 @@
 \usepackage[ngerman]{babel}
 \usepackage{fancyhdr}
 \usepackage{amsmath}
-\usepackage[noabbrev,capitalise]{cleveref}
+%\usepackage[noabbrev,capitalise]{cleveref}
 \usepackage[square]{natbib}
 \usepackage{url}
 \usepackage{graphicx}
 \usepackage{listings}
 \usepackage{chngcntr}
 
+
+
 %weitere Packages
 \usepackage{lipsum}
 
+\usepackage[hidelinks]{hyperref}
+\usepackage[noabbrev,capitalise,nameinlink]{cleveref}
+
+\usepackage{acronym}
+
+
+%-------------------
 
 \fancyhf{}
 \chead{\leftmark}
@@ -33,18 +42,31 @@
 \input{chapters/0.1_titelseite.tex}
 \input{chapters/0.2_zusammenfassung.tex}
 
+\clearpage
+
 %toc
 \pagenumbering{Roman}
 \setcounter{page}{3}
 \setcounter{tocdepth}{2}
 \tableofcontents
 
+%abkuerzungen
+\input{chapters/0.3_abkuerzungsverzeichnis.tex}
+
 %tables, figures
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Tabellenverzeichnis}
 \listoftables
+
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Abbildungsverzeichnis}
 \listoffigures
-\newpage
 
 %content
+\clearpage
+
 \pagestyle{fancy}
 \pagenumbering{arabic}
 \setcounter{page}{1}
