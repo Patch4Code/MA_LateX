@@ -12,6 +12,10 @@
 \usepackage{listings}
 \usepackage{chngcntr}
 
+%weitere Packages
+\usepackage{lipsum}
+
+
 \fancyhf{}
 \chead{\leftmark}
 \cfoot{\thepage}
@@ -26,8 +30,8 @@
 \begin{document}
 
 %title page
-\input{chapters/0_titelseite.tex}
-\input{chapters/zusammenfassung.tex}
+\input{chapters/0.1_titelseite.tex}
+\input{chapters/0.2_zusammenfassung.tex}
 
 %toc
 \pagenumbering{Roman}
@@ -45,12 +49,12 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 
-\input{chapters/motivation.tex}
-\input{chapters/grundlagen.tex}
-\input{chapters/konzept.tex}
-\input{chapters/umsetzung.tex}
-\input{chapters/evaluierung.tex}
-\input{chapters/fazit.tex}
+\input{chapters/1_einleitung.tex}
+\input{chapters/2_grundlagen.tex}
+\input{chapters/3_konzept.tex}
+\input{chapters/4_umsetzung.tex}
+\input{chapters/5_evaluierung.tex}
+\input{chapters/6_fazit.tex}
 
 \newpage
 
