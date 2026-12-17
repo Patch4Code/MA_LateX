@@ -1,13 +1,27 @@
 \chapter{Einleitung}
 \label{ch:einleitung}
 
-In diesem Kapitel ...
-
+In diesem Kapitel wird das Thema der vorliegenden Masterarbeit eingeführt. Hierfür werden die Motivation und inhaltliche Fokussierung dieser Arbeit beschrieben, gefolgt von der daraus resultierenden Zielsetzung sowie der Forschungsfrage. Abgerundet wird das Kapitel durch eine Zusammenfassung des Aufbaus dieser Masterarbeit. 
 
 \section{Motivation und Problemstellung}
 \label{sec:motivation}
 
-\lipsum[2-3]
+Digitale Modulhandbücher im Zusammenhang universitärer Studiengänge enthalten eine große Menge an Informationen. Einzelne Module lassen sich beispielsweise anhand ihrer Modulgruppe, der vergebenen ECTS-Punkte, des empfohlenen Semesters, der Prüfungsform, Lehrsprache oder inhaltlichen Beschreibung charakterisieren. Durch die existierende Vielzahl solcher Merkmale können Modulhandbuchdaten als hochdimensional betrachtet werden. Dabei gelten in Anlehnung an~\citet{LiuVisualizing2017} Datensätze mit mehr als drei beschreibenden Attributen als hochdimensional. 
+
+Der Zugriff auf diese Informationen erfolgt häufig über umfangreiche PDF-Dokumente, in denen die Module meist zunächst nach Modulgruppen geordnet aufgelistet und anschließend in alphabetischer Reihenfolge ausführlich beschrieben werden. Neben dieser klassischen Form existieren auch interaktive, webbasierte Ansätze zur Bereitstellung solcher Modulhandbuchdaten. So bietet beispielsweise der Bamberger Assistent zur Unterstützung der Lehrveranstaltungskoordination und -Auswahl (kurz BAULA) der Universität Bamberg die Möglichkeit Module in einem digitalen Modulkatalog einzusehen. Dieser ermöglicht beispielsweise eine Unterteilung nach Modulgruppen und Lehrstühlen sowie eine listenbasierte Ansicht mit textbasierter Suchfunktion~\citep{HirmerBaula2024}. 
+
+Eine Problematik bei der Bereitstellung von Modulhandbüchern in Form von PDF-Dokumenten besteht darin, dass diese teilweise sehr groß und unübersichtlich werden können. Ein Beispiel hierfür ist das Modulhandbuch (inkl. Modultabelle) des Masterstudiengangs Wirtschaftsinformatik an der Universität Bamberg, das Stand Wintersemester 2026/2027 über 600 Seiten umfasst~\citep{ModulhandbuchMAWI2026}. 
+
+Zudem setzen beide Formen (pdfs und web ...) setzen jedoch meistens voraus, dass Nutzerinnen und Nutzer bereits wissen, wonach sie suchen oder welche Begriffe sie dafür verwenden müssen. Andernfalls müssten große Mengen ausführlicher Informationen mit erheblichem Zeitaufwand durchgearbeitet werden. Gerade für Studierende oder Personen, die Interesse an einem Studium haben, ist es wenig attraktiv und nicht wirklich praktikabel, ein vollständiges Modulhandbuch zu lesen, um sich einen allgemeinen Eindruck zum verfügbaren Angebot zu verschaffen.
+
+Visuelle Datenexploration bietet eine geeignete Möglichkeit, eine Suche ohne konkrete Suchanfrage zu unterstützen. Dies ist insbesondere dann sinnvoll, wenn Nutzerinnen und Nutzer bislang nur wenig über die vorhandenen Daten wissen und ihre Ziele zu Beginn noch unscharf sind. Nach dem Prinzip „Overview first, zoom and filter, then details on demand“~\citep{ShneidermanTheEyes1996} kann zunächst ein Überblick über das gesamte Angebot vermittelt werden. Anschließend lassen sich interessante Bereiche schrittweise eingrenzen und einzelne Datenpunkte bzw. Module detaillierter betrachten. Durch visuelle Darstellungen können zudem Muster, Ähnlichkeiten und Zusammenhänge sichtbar werden, die in den bestehenden listen- oder textbasierten Darstellungen nur schwer oder gar nicht zu erkennen sind. 
+
+An dieser Stelle setzt die geplante Abschlussarbeit an. Ziel ist die Konzeption und Entwicklung webbasierter Prototypen zur interaktiven Exploration hochdimensionaler Modulhandbuchdaten. Auf Grundlage relevanter Visualisierungsliteratur sollen geeignete Verfahren ausgewählt, an die Eigenschaften des Datensatzes und die vorgesehene Nutzungssituation angepasst und innerhalb einer gemeinsamen Anwendung umgesetzt werden. In einer anschließenden Evaluation sollen die umgesetzten Visualisierungsansätze anschließend miteinander verglichen werden.  
+
+Die zentrale Forschungsfrage lautet: 
+\textit{Wie unterscheiden sich ausgewählte interaktive Visualisierungsverfahren hinsichtlich ihrer Eignung zur Exploration hochdimensionaler Modulhandbuchdaten, und wie lassen sie sich prototypisch mit Webtechnologien umsetzen?}
+
+Dabei sollen bevorzugt zwei besonders geeignete Visualisierungsverfahren gut umgesetzt und miteinander verglichen werden, anstatt eine größere Zahl von Ansätzen nur oberflächlich auszuarbeiten. Dadurch sollen möglichst ausgereifte und vergleichbare Prototypen entstehen, die das Potenzial einer solchen visuellen Exploration realistisch abbilden. Zugleich soll die Umsetzung so konzipiert werden, dass eine spätere Weiterentwicklung oder Integration in das BAULA-System grundsätzlich denkbar ist.
 
 
 
