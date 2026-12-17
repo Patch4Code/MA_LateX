@@ -12,24 +12,32 @@ Der Zugriff auf diese Informationen erfolgt häufig über umfangreiche PDF-Dokum
 
 Eine Problematik bei der Bereitstellung von Modulhandbüchern in Form von PDF-Dokumenten besteht darin, dass diese teilweise sehr groß und unübersichtlich werden können. Ein Beispiel hierfür ist das Modulhandbuch (inkl. Modultabelle) des Masterstudiengangs Wirtschaftsinformatik an der Universität Bamberg, das Stand Wintersemester 2026/2027 über 600 Seiten umfasst~\citep{ModulhandbuchMAWI2026}. 
 
-Zudem setzen beide Formen (pdfs und web ...) setzen jedoch meistens voraus, dass Nutzerinnen und Nutzer bereits wissen, wonach sie suchen oder welche Begriffe sie dafür verwenden müssen. Andernfalls müssten große Mengen ausführlicher Informationen mit erheblichem Zeitaufwand durchgearbeitet werden. Gerade für Studierende oder Personen, die Interesse an einem Studium haben, ist es wenig attraktiv und nicht wirklich praktikabel, ein vollständiges Modulhandbuch zu lesen, um sich einen allgemeinen Eindruck zum verfügbaren Angebot zu verschaffen.
+Zudem setzen sowohl die textbasierte Suche in PDF-Dokumenten als auch die Suchfunktion bei webbasierten Modulkatalogen voraus, dass Nutzende bereits wissen, wonach sie suchen oder welche Begriffe sie dafür verwenden müssen. Andernfalls müssten große Mengen ausführlicher Informationen mit erheblichem Zeitaufwand durchgearbeitet werden. Gerade für Studierende oder Personen, die Interesse an einem Studium haben, ist es wenig attraktiv und nicht wirklich praktikabel, ein vollständiges Modulhandbuch zu lesen, um sich einen allgemeinen Eindruck zum verfügbaren Angebot zu verschaffen.
 
-Visuelle Datenexploration bietet eine geeignete Möglichkeit, eine Suche ohne konkrete Suchanfrage zu unterstützen. Dies ist insbesondere dann sinnvoll, wenn Nutzerinnen und Nutzer bislang nur wenig über die vorhandenen Daten wissen und ihre Ziele zu Beginn noch unscharf sind. Nach dem Prinzip „Overview first, zoom and filter, then details on demand“~\citep{ShneidermanTheEyes1996} kann zunächst ein Überblick über das gesamte Angebot vermittelt werden. Anschließend lassen sich interessante Bereiche schrittweise eingrenzen und einzelne Datenpunkte bzw. Module detaillierter betrachten. Durch visuelle Darstellungen können zudem Muster, Ähnlichkeiten und Zusammenhänge sichtbar werden, die in den bestehenden listen- oder textbasierten Darstellungen nur schwer oder gar nicht zu erkennen sind. 
-
-An dieser Stelle setzt die geplante Abschlussarbeit an. Ziel ist die Konzeption und Entwicklung webbasierter Prototypen zur interaktiven Exploration hochdimensionaler Modulhandbuchdaten. Auf Grundlage relevanter Visualisierungsliteratur sollen geeignete Verfahren ausgewählt, an die Eigenschaften des Datensatzes und die vorgesehene Nutzungssituation angepasst und innerhalb einer gemeinsamen Anwendung umgesetzt werden. In einer anschließenden Evaluation sollen die umgesetzten Visualisierungsansätze anschließend miteinander verglichen werden.  
-
-Die zentrale Forschungsfrage lautet: 
-\textit{Wie unterscheiden sich ausgewählte interaktive Visualisierungsverfahren hinsichtlich ihrer Eignung zur Exploration hochdimensionaler Modulhandbuchdaten, und wie lassen sie sich prototypisch mit Webtechnologien umsetzen?}
-
-Dabei sollen bevorzugt zwei besonders geeignete Visualisierungsverfahren gut umgesetzt und miteinander verglichen werden, anstatt eine größere Zahl von Ansätzen nur oberflächlich auszuarbeiten. Dadurch sollen möglichst ausgereifte und vergleichbare Prototypen entstehen, die das Potenzial einer solchen visuellen Exploration realistisch abbilden. Zugleich soll die Umsetzung so konzipiert werden, dass eine spätere Weiterentwicklung oder Integration in das BAULA-System grundsätzlich denkbar ist.
+Visuelle Datenexploration bietet hier eine geeignete Möglichkeit, eine Suche ohne konkrete Suchanfrage zu unterstützen. Dies ist insbesondere dann sinnvoll, wenn Nutzende bislang nur wenig über die vorhandenen Daten wissen und ihre Ziele zu Beginn noch unscharf sind. Nach dem Prinzip „Overview first, zoom and filter, then details on demand“~\citep{ShneidermanTheEyes1996} kann zunächst ein Überblick über das gesamte Angebot vermittelt werden. Anschließend lassen sich interessante Bereiche schrittweise eingrenzen und einzelne Datenpunkte bzw. Module detaillierter betrachten. Durch visuelle Darstellungen können zudem Muster, Ähnlichkeiten und Zusammenhänge sichtbar werden, die in den bestehenden listen- oder textbasierten Darstellungen nur schwer oder gar nicht zu erkennen sind. 
 
 
 
 \section{Zielsetzung und Forschungsfrage}
 \label{sec:zielsetzung}
 
-\lipsum[2-3]
+An dieser Stelle setzt die vorliegende Masterarbeit an. Ziel ist die Konzeption und Entwicklung eines webbasierten Prototyps zur interaktiven Exploration hochdimensionaler Modulhandbuchdaten. Auf Grundlage relevanter Visualisierungsliteratur werden geeignete Visualisierungsverfahren ausgewählt, an die Eigenschaften der zugrundeliegenden Daten und die vorgesehene Nutzungssituation angepasst und innerhalb einer gemeinsamen Anwendung umgesetzt. Im Rahmen einer anschließenden Evaluation werden die umgesetzten Visualisierungsverfahren mit Blick auf ihre Eignung für die Exploration von Modulhandbuchdaten miteinander verglichen.  
 
+\medskip
+
+\noindent
+\hangindent=1cm
+\hangafter=1
+Die zentrale Forschungsfrage lautet:\\
+\textit{Wie unterscheiden sich ausgewählte interaktive Visualisierungsverfahren hinsichtlich ihrer Eignung zur Exploration hochdimensionaler Modulhandbuchdaten, und wie lassen sie sich prototypisch mit Webtechnologien umsetzen?}
+\medskip
+
+\noindent
+Um diese Forschungsfrage zu beantworten, werden drei unterschiedliche  Visualisierungsansätze betrachtet. Diese umfassen dabei ein zweidimensionales Embedding mit Dimensionsreduktion, parallele Koordinaten sowie eine visuelle Tabelle. Die drei Ansätze werden innerhalb eines gemeinsamen webbasierten Prototyps umgesetzt, wobei möglichst ausgereifte und vergleichbare Varianten entstehen sollen, die das Potenzial einer solchen visuellen Exploration realistisch abbilden. 
+
+Der Schwerpunkt der Arbeit liegt dabei auf der Konzeption und prototypischen Umsetzung. Die anschließende vergleichende Evaluation soll erste Tendenzen aufzeigen, wie gut sich die Visualisierungsverfahren für die Exploration von Modulhandbuchdaten eignen. Dabei sollen verschiedene Stärken, Schwächen und mögliche Probleme der Ansätze und ihrer Umsetzung sichtbar werden, wodurch eine Grundlage für weiterführende Untersuchungen geschaffen wird.
+
+Eine Integration in das bestehende BAULA-System der Universität Bamberg ist dabei nicht Bestandteil dieser Arbeit. Die Umsetzung wird jedoch so konzipiert, dass eine spätere Weiterentwicklung oder Integration in das BAULA-System grundsätzlich möglich ist. 
 
 
 
