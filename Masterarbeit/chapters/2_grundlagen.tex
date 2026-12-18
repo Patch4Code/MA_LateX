@@ -10,30 +10,32 @@ In diesem Kapitel werden theoretische Grundlagen und verwandte Arbeiten im Zusam
 \section{Informationsvisualisierung und visuelle Exploration}
 \label{sec:informationsvisualisierung}
 
-Nach~\citet[S.~1]{Munzner2014Visualization} versteht man unter Visualisierung die computergestützte visuelle Darstellung von Datensätzen, um Menschen bei der effektiven Bewältigung von Aufgaben zu unterstützen. Dabei sollen menschliche Fähigkeiten erweitert werden, anstatt diese durch computergestützte Entscheidungsverfahren zu ersetzen. Informationsvisualisierung (\textit{Information Visualization}) ist dabei ein Teilgebiet der Visualisierung , bei dem die räumliche Anordnung der Daten nicht durch den Datensatz vorgegeben ist, sondern bei der Gestaltung der Visualisierung durch den Designer festgelegt wird. Eine zentrale Herausforderung ist die Frage, ob die gewählte Darstellungsform für die vorliegenden Daten und damit verknüpften Aufgaben geeignet ist ~\citep[S.~29]{Munzner2014Visualization}. 
+Nach~\citet[S.~1]{Munzner2014Visualization} versteht man unter Visualisierung die computergestützte visuelle Darstellung von Datensätzen, um Menschen bei der effektiven Bewältigung von Aufgaben zu unterstützen. Dabei sollen menschliche Fähigkeiten erweitert werden, anstatt diese durch computergestützte Entscheidungsverfahren zu ersetzen. \textbf{Informationsvisualisierung} (\textit{Information Visualization}) ist dabei ein Teilgebiet der Visualisierung , bei dem die räumliche Anordnung der Daten nicht durch den Datensatz vorgegeben ist, sondern bei der Gestaltung der Visualisierung durch den Designer festgelegt wird. Eine zentrale Herausforderung ist die Frage, ob die gewählte Darstellungsform für die vorliegenden Daten und damit verknüpften Aufgaben geeignet ist ~\citep[S.~29]{Munzner2014Visualization}. 
 
 Ergänzend heben~\citet{KeimChallenges2006} die Bedeutung von Interaktivität hervor und definieren Informationsvisualisierung als die Vermittlung von abstrakten, handlungsrelevanten Daten mithilfe von interaktiven visuellen Schnittstellen. Interaktion ist insbesondere deshalb relevant, da mit steigender Komplexität und der Größe von Datensätzen sowohl die menschliche Wahrnehmung als auch die Darstellungsmöglichkeiten von Anzeigegeräten an ihre Grenze stoßen. Durch Interaktion ist es beispielsweise möglich,  die aktuelle Ansicht zu wechseln oder eine Betrachtung auf verschiedenen Detailebenen zu ermöglichen \citep[S.~9]{Munzner2014Visualization}.
 
 Ziel und Zweck von Visualisierungen ist es dabei Daten für Menschen besser "lesbar" zu machen. Visualisierungen ermöglichen es nämlich, Daten auch dann analysieren zu können, wenn im Vorfeld nicht klar ist, welche Fragen gestellt werden müssen und somit eher vage Analyseaufgaben vorliegt. Dabei wird das menschliche visuelle System zur Mustererkennung genutzt, um so die menschlichen Fähigkeiten bei der Analyse der Daten zu erweitern. Dem konträr gegenüber stehen klar definierten Fragestellungen, die  häufig durch rein computergestützte Verfahren aus dem Bereich der Statistik oder Machine Learning übernommen werden können \citep[S.~2-3]{Munzner2014Visualization}.  
 
-Visualisierungen sind insbesondere auch dann besonders effektiv, wenn eine detaillierte Betrachtung der Datenstruktur mehr wertvolle Erkenntnisse liefert als eine rein statistische Auswertung. Als Beispiel ist hier ...
+Visualisierungen sind insbesondere auch dann effektiv, wenn eine detaillierte Betrachtung der Datenstruktur mehr wertvolle Erkenntnisse liefert als eine rein statistische Auswertung. Ein klassisches Beispiel ist hier das Anscombe-Quartett: Es besteht aus vier Datensätze mit identischen Mittelwerten, Varianzen und Korrelationen, deren offensichtlich unterschiedliche Struktur sich aber erst mithilfe von Informationsvisualisierungen in Form von Punktwolke zeigt (siehe ~\cref{fig:anscombe}) \citetext{\citealp[S.~7--9]{Munzner2014Visualization}; \citealp{AnscombeGraphs1973}}. 
 
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{figures/anscombe_quartett.pdf}
+	\caption[Anscombe-Quartett]{Anscombe-Quartett mit vier
+		Datensätzen mit identischen statistischen Eigenschaften nach \citet{AnscombeGraphs1973}.}
+	\label{fig:anscombe}
+\end{figure}
 
+Zur Abgrenzung von anderen Bereichen der Datenvisualisierung liegt der Fokus von Informationsvisualisierung auf der Darstellung von nichtphysischen, abstrakten Daten (z. B. Textdokumenten wie Modulhandbüchern). Demgegenüber basiert wissenschaftliche Visualisierung (\textit{Scientific Visualization}) typischerweise auf Daten mit physischem Bezug (z. B. geografischen Daten oder Daten zum menschlichen Körper) und \textit{Visual Analytics} legt den Schwerpunkt auf die Verwendung von Visualisierung in umfangreicheren Datenanalysesystemen zusammen mit Data-Mining-Algorithmen~\citep[S.~166]{SteedInteractive2017}.
 
-Bsp aus Munzner mit identischem Median aber sehr untschoedlicher verteilung cer Daten heruiasgehend aus visualisieurng
+Ein im Kontext dieser Masterarbeit wichtiger Aspekt von Informationsvisualisierung der zuvor schon angedeutet wurde, ist \textbf{visuelle Exploration}. Darunter versteht man ... 
+
+Dabei ist nach \citet{KeimInformation2002}
+
+Ein zentrales Mantra hierzu stammt von ...
+
 
 \vspace{\baselineskip}
-
-
-
-
-Abgrenzung zu Wissenschaftliche Visualisierung, Visual Analytics Computergrafik Grafikdesign
-
-
-
-
-Ein Aspekt von Informationsvisualisierung der gardae schon angedeutet wurde ist die visuelle Exploration. ...
-
 
 visuelle Exploration
 - Gezielte Suche, Browsing und explorative Suche
@@ -43,7 +45,7 @@ Shneidermans Mantra und
 die Rolle dynamischer Filterung
 
 
-
+[Munzner, Keim, Shneiderman, Dörk]
 
 
 
