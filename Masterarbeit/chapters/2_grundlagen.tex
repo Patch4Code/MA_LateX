@@ -14,7 +14,7 @@ Nach~\citet[S.~1]{Munzner2014Visualization} versteht man unter Visualisierung di
 
 Ergänzend heben~\citet{KeimChallenges2006} die Bedeutung von Interaktivität hervor und definieren Informationsvisualisierung als die Vermittlung von abstrakten, handlungsrelevanten Daten mithilfe von interaktiven visuellen Schnittstellen. Interaktion ist insbesondere deshalb relevant, da mit steigender Komplexität und der Größe von Datensätzen sowohl die menschliche Wahrnehmung als auch die Darstellungsmöglichkeiten von Anzeigegeräten an ihre Grenze stoßen. Durch Interaktion ist es beispielsweise möglich,  die aktuelle Ansicht zu wechseln oder eine Betrachtung auf verschiedenen Detailebenen zu ermöglichen \citep[S.~9]{Munzner2014Visualization}.
 
-Ziel und Zweck von Visualisierungen ist es dabei Daten für Menschen besser "lesbar" zu machen. Visualisierungen ermöglichen es nämlich, Daten auch dann analysieren zu können, wenn im Vorfeld nicht klar ist, welche Fragen gestellt werden müssen und somit eher vage Analyseaufgaben vorliegt. Dabei wird das menschliche visuelle System zur Mustererkennung genutzt, um so die menschlichen Fähigkeiten bei der Analyse der Daten zu erweitern. Dem konträr gegenüber stehen klar definierten Fragestellungen, die  häufig durch rein computergestützte Verfahren aus dem Bereich der Statistik oder Machine Learning übernommen werden können \citep[S.~2-3]{Munzner2014Visualization}.  
+Ziel und Zweck von Visualisierungen ist es dabei Daten für Menschen besser "lesbar" zu machen. Visualisierungen ermöglichen es nämlich, Daten auch dann analysieren zu können, wenn im Vorfeld nicht klar ist, welche Fragen gestellt werden müssen und somit eher vage Analyseaufgaben vorliegt. Dabei wird das menschliche visuelle System zur Mustererkennung genutzt, um so die menschlichen Fähigkeiten bei der Analyse der Daten zu erweitern. Dem konträr gegenüber stehen klar definierten Fragestellungen, die häufig durch rein computergestützte Verfahren aus dem Bereich der Statistik oder Machine Learning übernommen werden können \citep[S.~2-3]{Munzner2014Visualization}.  
 
 Visualisierungen sind insbesondere auch dann effektiv, wenn eine detaillierte Betrachtung der Datenstruktur mehr wertvolle Erkenntnisse liefert als eine rein statistische Auswertung. Ein klassisches Beispiel ist hier das Anscombe-Quartett: Es besteht aus vier Datensätze mit identischen Mittelwerten, Varianzen und Korrelationen, deren offensichtlich unterschiedliche Struktur sich aber erst mithilfe von Informationsvisualisierungen in Form einer Punktwolke zeigt (siehe ~\cref{fig:anscombe}) \citetext{\citealp[S.~7--9]{Munzner2014Visualization}; \citealp{AnscombeGraphs1973}}. 
 
@@ -28,11 +28,9 @@ Visualisierungen sind insbesondere auch dann effektiv, wenn eine detaillierte Be
 
 Zur Abgrenzung von anderen Bereichen der Datenvisualisierung liegt der Fokus von Informationsvisualisierung auf der Darstellung von nichtphysischen, abstrakten Daten (z. B. Textdokumenten wie Modulhandbüchern). Demgegenüber basiert wissenschaftliche Visualisierung (\textit{Scientific Visualization}) typischerweise auf Daten mit physischem Bezug (z. B. geografischen Daten oder Daten zum menschlichen Körper) und \textit{Visual Analytics} legt den Schwerpunkt auf die Verwendung von Visualisierung in umfangreicheren Datenanalysesystemen zusammen mit Data-Mining-Algorithmen~\citep[S.~166]{SteedInteractive2017}.
 
-Ein im Kontext dieser Masterarbeit wichtiger Aspekt von Informationsvisualisierung der zuvor schon angedeutet wurde, ist \textbf{visuelle Exploration}. Dabei besteht die Grundlegende Idee von visueller Exploration nach \citet{KeimInformation2002} darin, Daten als Visualisierung zu präsentieren und so Menschen die Möglichkeit zu geben, Erkenntnisse zu gewinnen, Schlussfolgerungen zu ziehen und direkt mit den Daten zu interagieren. Dabei ist visuelle Exploration besonders dann hilfreich, wenn Nutzende nicht viel über die vorliegenden Daten wissen und auch die Explorationsziele nur vage formuliert sind. Durch die direkte Involvierung der Menschen in die Exploration, können diese Ziele währen des Prozesses kontinuierlich angepasst werden~\citep{KeimInformation2002}. 
+Ein im Kontext dieser Masterarbeit wichtiger Aspekt von Informationsvisualisierung, der zuvor schon angedeutet wurde, ist \textbf{visuelle Exploration}. Dabei besteht die grundlegende Idee von visueller Exploration nach \citet{KeimInformation2002} darin, Daten als Visualisierung zu präsentieren und so Menschen die Möglichkeit zu geben, Erkenntnisse zu gewinnen, Schlussfolgerungen zu ziehen und direkt mit den Daten zu interagieren. Dabei ist visuelle Exploration besonders dann hilfreich, wenn Nutzende nicht viel über die vorliegenden Daten wissen und auch die Explorationsziele nur vage formuliert sind. Durch die direkte Involvierung der Menschen in die Exploration, können diese Ziele während des Prozesses kontinuierlich angepasst werden~\citep{KeimInformation2002}. 
 
 Wie \citet{DörkNavigating2012} in ihrem Fachartikel zu webbasierter Informationssuche beschrieben, besteht eine Herausforderung von traditionellen Suchsystemen mit Schlüsselwörtern darin, einen möglicherweise noch vagen Informationswunsch in konkrete Suchbegriffe umzusetzen. Interaktive Visualisierungen können hierbei unterstützten eingesetzt werden, um einen Überblick über den Informationsraum zu liefern und durch Interaktion die Suche schrittweise zu verfeinern. Nach \citet{YalcinCognitive2016} kann Exploration dabei als ein zyklischer und dynamischer Prozess verstanden werden, bei dem sich aus neuen Erkenntnissen weiterführende Fragestellungen ergeben und so bestehende Ziele verändert werden können.
-
-Dies lässt sich klar auf den Anwendungskontext dieser Masterarbeit übertragen. Auch beim durchsuchen eines Modulhandbuchs beginnen Studierende nicht zwingend mit einem konkreten Suchziel. Durch eine visuelle Darstellung des Modulangebots können zunächst Strukturen oder interessante Module entdeckt werden, woraus wieder neue und konkretere Informationsbedürfnisse entstehen können.       
 
 Ein zentrales Gestaltungsprinzip in diesem Zusammenhang stammt von \citet{ShneidermanTheEyes1996}, der mit dem sogenannten \textit{Visual Information-Seeking Mantra} die visuelle Exploration von Daten als einen dreistufigen Prozess beschriebt: 
 
@@ -41,25 +39,11 @@ Ein zentrales Gestaltungsprinzip in diesem Zusammenhang stammt von \citet{Shneid
 \end{center}
 
 \noindent
-Zuerst soll sich der Nutzer einen Überblick über den gesamten Datensatz verschaffen können. Anschließend können interessante Bereiche genauer betrachtet und die dargestellten Daten durch die Anwendung von Filtern eingegrenzt werden. Dadurch lässt sich beispielsweise einen übersichtlicheres Gesamtbild erhalten. Zusätzlich lassen sich optional detailliertere Informationen zu einzelnen Datenpunkten einsehen. Ergänzend besteht die Möglichkeit Beziehungen zwischen Datenelementen sichtbar zu machen (\textit{Relate}) \citep{ShneidermanTheEyes1996}. Dies könnte man zum Beispiel erreichen, indem Datenpunkte mit demselben Wert für eine bestimmte Eigenschaft farblich hervorgehoben werden.   
+Zuerst soll sich der Nutzer einen Überblick über den gesamten Datensatz verschaffen können. Anschließend können interessante Bereiche genauer betrachtet und die dargestellten Daten durch die Anwendung von Filtern eingegrenzt werden. Dadurch lässt sich beispielsweise ein übersichtlicheres Gesamtbild erhalten. Zusätzlich lassen sich optional detailliertere Informationen zu einzelnen Datenpunkten einsehen. Ergänzend besteht die Möglichkeit Beziehungen zwischen Datenelementen sichtbar zu machen (\textit{Relate}) \citep{ShneidermanTheEyes1996}. Dies könnte man zum Beispiel erreichen, indem Datenpunkte mit demselben Wert für eine bestimmte Eigenschaft farblich hervorgehoben werden.   
 
+Eine besondere Rolle innerhalb des Filterprozesses von Daten spielen dynamische Abfragen (\textit{Dynamic Queries}). \citet{ShneidermanTheEyes1996} beschreibt diese als eine Form der direkten Manipulation, bei der sowohl die verfügbaren Aktionen als auch das Ergebnis der Abfrage dem Benutzer visuell angezeigt werden. Änderungen sind dabei schnell und schrittweise möglich und können auch problemlos wieder rückgängig gemacht werden. Nutzende erhalten dabei auch unmittelbare Rückmeldungen über die Wirkung ihrer Aktionen. Auf diese Weise wird auch die Exploration der Daten gefördert. So lassen sich beispielsweise  die dargestellten Daten mithilfe von Schiebereglern oder auswählbaren Kategorien interaktiv eingrenzen.  
 
-All dies lässt sich gut auf ... übertragen (ggf. das ans Ende packen übertragen auf Modulhandbuch Daten)
-
-
-
-
-Dynamic Queries ... beschreibt sie als eine Form von direct-manipulation queries
-Aktionen und Ergebnisse visuell sichtbar
-Änderungen sind schnell, inkrementell und reversibel
-Feedback unmittelbar
-keine klassischen Fehlermeldungen wie bei Query-Sprachen
-Interaktion fördert Exploration
-
---> Nutzer müssen so nicht im Voraus wissen, welche Module sie suchen oder welche exakten Werte sie eingeben möchten. Sie verändern interaktiv Filter und Visualisierung und entwickeln ihr Informationsbedürfnis während der Exploration.
-
-\vspace{\baselineskip}
-
+Die beschriebenen Konzepte lassen sich alle gut auf den Anwendungskontext dieser Masterarbeit übertragen. Auch beim  Durchsuchen eines Modulhandbuchs beginnen Studierende nicht zwingend mit einem konkreten Suchziel. Durch eine visuelle Darstellung des Modulangebots können zunächst Strukturen oder interessante Module entdeckt werden, woraus wieder neue und konkretere Informationsbedürfnisse entstehen können. Interaktive Filter ermöglichen es zudem das Modulangebot nach verschiedenen Kriterien einzugrenzen. Bei Bedarf können auch spezifische Informationen zu einzelnen Modulen abgerufen werden.    
 
 
 
@@ -69,6 +53,12 @@ Interaktion fördert Exploration
 % ------------------------------------------------------------
 \section{Daten- und Aufgabenabstraktion}
 \label{sec:daten-aufgaben-abstarktion}
+
+
+%\vspace{\baselineskip}
+
+
+
 
 
 \subsection{Datensatztypen, Attributtypen und Hochdimensionalität}
