@@ -112,20 +112,18 @@ Anhand dieser Datentypen unterscheidet \citet[S.~24-25]{Munzner2014Visualization
 		\end{tabularx}
 \end{table}
 
-Da Tabellen im Kontext dieser Arbeit der relevante Datensatztyp sind, werden diese hier noch etwas genauer beschrieben: ...
+Im Hinblick auf die Betrachtung der Datensatztypen ist klar zwischen der tatsächlichen Struktur der Daten und ihrer visuellen Darstellung zu unterscheiden. So beschriebt beispielsweise eine oben angeführte Tabelle erst einmal nur den strukturellen Aufbau des Datensatzes, unabhängig davon wie dieser später visualisiert wird~\citep[S.~25]{Munzner2014Visualization}. In realen Anwendungen treten außerdem häufig auch Kombinationen von verschiedenen Datensatztypen auf~\citep[S.~30]{Munzner2014Visualization}, wodurch z. B. tabellarische Daten intern auch hierarchische Strukturen aufweisen können. 
 
+Standardmäßig liegen Datensätze für Visualisierungen in Form einer statischen Datei vor. Zusätzlich existieren auch sogenannte dynamische Datenströme, die hier jedoch nicht weiterführend betrachtet werden sollen \citep[S.~31]{Munzner2014Visualization}.
 
-...
+Bei den Attributen, die ein Datenobjekt beschreiben, unterscheidet~\citet[S.~31-33]{Munzner2014Visualization} zwischen kategorialen und geordneten Attributen, wobei bei sich letztere wiederum in ordinal und quantitativ unterteilen lassen. Zudem können diese geordneten Daten geradlinig von einem Minimum bis zu einem Maximum verlaufen (\textit{Sequential}), von einem neutralen Mittelpunkt aus in zwei entgegengesetzte Richtungen gehen (\textit{Diverging}) oder zyklisch angeordnet sein (\textit{Cyclic}).
 
-
-
-Im weiteren Verlauf dieser Arbeit werden diese als \textit{multikategoriale Attribute} bezeichnet.
-
+Ergänzend kann bei kategorialen Attributen zwischen einwertig und mehrwertig unterschieden werden. Bei mehrwertigen kategorialen Attributen kann ein Datenobjekt gleichzeitig zu mehreren Kategorien zugeordnet sein \citep{YalcinAggreSet2016}. Diese Unterscheidung ist für die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten relevant. \cref{tab:attributtypen} fasst die ergänzten Attributtypen übersichtlich zusammen. Im weiteren Verlauf dieser Arbeit werden mehrwertige kategoriale Attribute als \textit{multikategoriale Attribute} bezeichnet, einwertige kategoriale Attribute wiederum vereinfacht als \textit{kategoriale Attribute}.
 
 \begin{table}[htbp]
 	\centering
 	\caption{Überblick über grundlegende Attributtypen in Anlehnung
-		an~\citet[S.~32]{Munzner2014Visualization}}
+		an~\citet[S.~31-33]{Munzner2014Visualization}}
 	\label{tab:attributtypen}
 	\renewcommand{\arraystretch}{1.3}
 	\begin{tabularx}{\textwidth}{
@@ -169,6 +167,9 @@ Im weiteren Verlauf dieser Arbeit werden diese als \textit{multikategoriale Attr
 
 Wie bereits kurz in der Einleitung angeführt, versteht man unter Hochdimensionalität ...
 
+heterogen
+
+mehrwertig
 
 \vspace{\baselineskip}
 
