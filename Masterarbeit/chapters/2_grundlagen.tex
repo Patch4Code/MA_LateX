@@ -67,9 +67,9 @@ Im Folgenden werden zunächst verschiedene Datensatz- und Attributtypen, sowie d
 
 Um allgemein einen guten Visualisierungsansatz entwickeln zu können, ist es wichtig zu verstehen welche Daten vorliegen und wie diese genau strukturiert sind. Es sind also  sowohl die Bedeutung als auch die abstrakte Struktur der Daten relevant~\citep[S.~21-23]{Munzner2014Visualization}.
 
-Nach \citet[S.~23-24]{Munzner2014Visualization} existieren fünf grundlegende Datentypen, deren Kombinationen unterschiedliche Datensatztypen bilden. Dazu gehören Datenobjekte (\textit{Items}), Attribute (\textit{Attributes}), Verbindungen (\textit{Links}), Positionen (\textit{Positions}) und Raster (\textit{Grids}). Ein Datenobjekt ist dabei eine einzelne betrachtete Einheit im Datensatz, während Attribute dann die Ausprägungen bzw. Eigenschaften dieses Datenpunkts sind. Verbindungen bilden wiederum Beziehungen zwischen Datenobjekten ab und Positionen sowie Raster sind besonders für die Beschreibung von räumlichen Daten relevant. 
+Nach \citet[S.~23-24]{Munzner2014Visualization} existieren fünf grundlegende \textbf{Datentypen}, deren Kombinationen unterschiedliche Datensatztypen bilden. Dazu gehören Datenobjekte (\textit{Items}), Attribute (\textit{Attributes}), Verbindungen (\textit{Links}), Positionen (\textit{Positions}) und Raster (\textit{Grids}). Ein Datenobjekt ist dabei eine einzelne betrachtete Einheit im Datensatz, während Attribute dann die Ausprägungen bzw. Eigenschaften dieses Datenpunkts sind. Verbindungen bilden wiederum Beziehungen zwischen Datenobjekten ab und Positionen sowie Raster sind besonders für die Beschreibung von räumlichen Daten relevant. 
 
-Anhand dieser Datentypen unterscheidet \citet[S.~24-25]{Munzner2014Visualization} zwischen vier grundlegenden Datensatztypen (Tabellen, Netzwerke/Bäume, Felder und Geometrien), die mit Beschreibung und Beispiel in~\cref{tab:datensatztypen} dargestellt sind. Weitere Möglichkeiten die hier nicht genauer ausgeführt werden sind Cluster, Sets und Listen.  
+Anhand dieser Datentypen unterscheidet \citet[S.~24-25]{Munzner2014Visualization} zwischen vier grundlegenden \textbf{Datensatztypen} (Tabellen, Netzwerke/Bäume, Felder und Geometrien), die mit Beschreibung und Beispiel in~\cref{tab:datensatztypen} dargestellt sind. Weitere Möglichkeiten die hier nicht genauer ausgeführt werden sind Cluster, Sets und Listen.  
 
 \begin{table}[htbp]
 	\centering
@@ -116,7 +116,7 @@ Im Hinblick auf die Betrachtung der Datensatztypen ist klar zwischen der tatsäc
 
 Standardmäßig liegen Datensätze für Visualisierungen in Form einer statischen Datei vor. Zusätzlich existieren auch sogenannte dynamische Datenströme, die hier jedoch nicht weiterführend betrachtet werden sollen \citep[S.~31]{Munzner2014Visualization}.
 
-Bei den Attributen, die ein Datenobjekt beschreiben, unterscheidet~\citet[S.~31-33]{Munzner2014Visualization} zwischen kategorialen und geordneten Attributen, wobei bei sich letztere wiederum in ordinal und quantitativ unterteilen lassen. Zudem können diese geordneten Daten geradlinig von einem Minimum bis zu einem Maximum verlaufen (\textit{Sequential}), von einem neutralen Mittelpunkt aus in zwei entgegengesetzte Richtungen gehen (\textit{Diverging}) oder zyklisch angeordnet sein (\textit{Cyclic}).
+Bei den \textbf{Attributen}, die ein Datenobjekt beschreiben, unterscheidet~\citet[S.~31-33]{Munzner2014Visualization} zwischen kategorialen und geordneten Attributen, wobei bei sich letztere wiederum in ordinal und quantitativ unterteilen lassen. Zudem können diese geordneten Daten geradlinig von einem Minimum bis zu einem Maximum verlaufen (\textit{Sequential}), von einem neutralen Mittelpunkt aus in zwei entgegengesetzte Richtungen gehen (\textit{Diverging}) oder zyklisch angeordnet sein (\textit{Cyclic}).
 
 Ergänzend kann bei kategorialen Attributen zwischen einwertig und mehrwertig unterschieden werden. Bei mehrwertigen kategorialen Attributen kann ein Datenobjekt gleichzeitig zu mehreren Kategorien zugeordnet sein \citep{YalcinAggreSet2016}. Diese Unterscheidung ist für die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten relevant. \cref{tab:attributtypen} fasst die ergänzten Attributtypen übersichtlich zusammen. Im weiteren Verlauf dieser Arbeit werden mehrwertige kategoriale Attribute als \textit{multikategoriale Attribute} bezeichnet, einwertige kategoriale Attribute wiederum vereinfacht als \textit{kategoriale Attribute}.
 
@@ -148,33 +148,31 @@ Ergänzend kann bei kategorialen Attributen zwischen einwertig und mehrwertig un
 		& Filmgenres, Zutaten eines Rezepts \\
 		\addlinespace
 		
-		Ordinal \newline
+		Geordnet, ordinal (Ordinal) \newline
 		(\textit{Ordinal})
 		& Werte besitzen eine natürliche Reihenfolge, die Abstände
 		zwischen ihnen sind jedoch nicht eindeutig interpretierbar.
 		& Kleidungsgröße, Film-Rangliste \\
 		\addlinespace
 		
-		Quantitativ \newline
+		Geordnet, quantitativ \newline
 		(\textit{Quantitative})
-		& Numerische Werte, deren Abstände quantitativ
-		interpretiert werden können.
+		& Numerische Werte mit natürlicher Reihenfolge und interpretierbaren Abständen.
 		& Gewicht, Körpergröße \\
 		\bottomrule
 	\end{tabularx}
 \end{table}
 
 
-Wie bereits kurz in der Einleitung angeführt, versteht man unter Hochdimensionalität ...
+Wie schon bereits kurz in \cref{ch:einleitung} angeführt wurde, kann ein Datensatz mit mehr als drei Attributen innerhalb des Definitionsbereichs eines Datenobjekts als \textbf{hochdimensional} angesehen werden \citep{LiuVisualizing2017}. Die konkrete Anzahl an  Attributen wird dabei als Dimensionalität des Datensatzes bezeichnet~\citep{KeimInformation2002}. So lässt sich ein Datenobjekt mit $n$ Attributen als Punkt in einem $n$-dimensionalen Raum begreifen~\citep{ShneidermanTheEyes1996}.
 
-heterogen
+Solche hochdimensionalen Daten bringen jedoch Herausforderungen mit sich, da die einzelnen Dimensionen nicht so einfach auf die zweidimensionale Darstellungsfläche eines Bildschirms abgebildet werden können~\citep{KeimInformation2002}. Neben den Limitationen von physischen Anzeigegeräten stößt auch die menschliche visuelle Wahrnehmung bei höherdimensionalen Strukturen an ihre Grenzen~\citep{LiuVisualizing2017}.
 
-mehrwertig
+Zudem sind solche multidimensionalen Datensätze häufig auch heterogen, d. h. Da\-ten\-ob\-jek\-te enthalten unterschiedliche Attributtypen \citep{MatuteEvaluating2022}. So können beispielsweise  nummerisch quantitative, ordinale, kategoriale und multikategoriale Attribute innerhalb desselben Datensatzes zusammen auftreten. Diese Heterogenität kann im Zusammenhang bestimmter Visualisierungsverfahren leicht zu Problemen führen \citep{SteedCrossVis2020}. 
 
-\vspace{\baselineskip}
+Die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten weisen sowohl Hochdimensionalität als auch Heterogenität auf. Eine genauere Betrachtung dieser zugrundeliegenden Datenstruktur folgt in \cref{ch:konzeption}. 
 
-Allgemeine Unterscheidung von Datenstrukturen und Attributtypen. Besonderheiten
-hochdimensionaler, heterogener und mehrwertiger Daten.
+
 
 
 
@@ -186,6 +184,7 @@ hochdimensionaler, heterogener und mehrwertiger Daten.
 Zusammenhang zwischen Daten, Nutzungszielen und Darstellungsformen; Übersetzung
 domänenspezifischer Fragen in abstrakte Aufgaben.
 
+\vspace{\baselineskip}
 
 \lipsum[2-3]
 
