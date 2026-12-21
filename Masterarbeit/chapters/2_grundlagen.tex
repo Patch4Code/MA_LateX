@@ -51,18 +51,18 @@ Die beschriebenen Konzepte lassen sich alle gut auf den Anwendungskontext dieser
 % ------------------------------------------------------------
 % Daten- und Aufgabenabstraktion
 % ------------------------------------------------------------
-\section{Daten- und Aufgabenabstraktion}
+\section{Daten- und Aufgabenabstraktion im What–Why–How-Framework}
 \label{sec:daten-aufgaben-abstarktion}
 
 Bei der Auswahl und Gestaltung von Visualisierungsverfahren sind sowohl die zugrundeliegenden Daten wichtig als auch die Aufgaben, die Nutzende mithilfe der Visualisierungen ausführen möchten. Aus diesem Grund ist es möglich, dass eine Visualisierungstechnik für eine bestimmte Aufgabe geeignet ist, während sie für eine andere Aufgabe mit derselben Datenmenge nicht so gut funktioniert~\citep[S.~11]{Munzner2014Visualization}.
 
 Ein relevanter Schritt ist deshalb die Abstraktion von Daten und Aufgaben. Konkrete Daten und Aufgaben müssen also zunächst in allgemeine Datentypen und Aufgabentypen übersetzt werden, um anhand dessen geeignete Visualisierungsverfahren auswählen und ausgestalten zu können. In diesem Zusammenhang ist es auch wichtig zu prüfen, ob und wie die Rohdaten vor der Nutzung für die Visualisierung erst aufbereitet oder in ein passenderes Format umgewandelt werden müssen~\citep[S.~70--71]{Munzner2014Visualization}. 
 
-Im Folgenden werden zunächst verschiedene Datensatz- und Attributtypen, sowie der Begriff der Hochdimensionalität betrachtet. Danach wird unter anderem auf die Abstraktion von Aufgaben und das What–Why–How-Framework eingegangen.     
+Die Gliederung dieses Abschnitts orientiert sich am What–Why–How-Framework nach Munzner, das in~\cref{subsec:what-why-how} näher erläutert wird. Dabei werden im Folgenden zunächst verschiedene Datensatz- und Attributtypen, sowie der Begriff der Hochdimensionalität betrachtet. Danach wird unter anderem auf die Abstraktion von Aufgaben und das What–Why–How-Framework eingegangen.     
 
 
 
-\subsection{Datensatztypen, Attributtypen und Hochdimensionalität}
+\subsection{Datensatztypen, Attributtypen und Hochdimensionalität (What)}
 \label{subsec:datensatztypen}
 
 Um allgemein einen guten Visualisierungsansatz entwickeln zu können, ist es wichtig zu verstehen welche Daten vorliegen und wie diese genau strukturiert sind. Es sind also  sowohl die Bedeutung als auch die abstrakte Struktur der Daten relevant~\citep[S.~21-23]{Munzner2014Visualization}.
@@ -71,7 +71,7 @@ Nach \citet[S.~23-24]{Munzner2014Visualization} existieren fünf grundlegende \t
 
 Anhand dieser Datentypen unterscheidet \citet[S.~24-25]{Munzner2014Visualization} zwischen vier grundlegenden \textbf{Datensatztypen} (Tabellen, Netzwerke/Bäume, Felder und Geometrien), die mit Beschreibung und Beispiel in~\cref{tab:datensatztypen} dargestellt sind. Weitere Möglichkeiten die hier nicht genauer ausgeführt werden sind Cluster, Sets und Listen.  
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 	\centering
 	\caption{Überblick über grundlegende Datensatztypen nach~\citet[S.~24-30]{Munzner2014Visualization}.}
 	\label{tab:datensatztypen}
@@ -120,7 +120,7 @@ Bei den \textbf{Attributen}, die ein Datenobjekt beschreiben, unterscheidet~\cit
 
 Ergänzend kann bei kategorialen Attributen zwischen einwertig und mehrwertig unterschieden werden. Bei mehrwertigen kategorialen Attributen kann ein Datenobjekt gleichzeitig zu mehreren Kategorien zugeordnet sein \citep{YalcinAggreSet2016}. Diese Unterscheidung ist für die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten relevant. \cref{tab:attributtypen} fasst die ergänzten Attributtypen übersichtlich zusammen. Im weiteren Verlauf dieser Arbeit werden mehrwertige kategoriale Attribute als \textit{multikategoriale Attribute} bezeichnet, einwertige kategoriale Attribute wiederum vereinfacht als \textit{kategoriale Attribute}.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 	\centering
 	\caption{Überblick über grundlegende Attributtypen in Anlehnung
 		an~\citet[S.~31-33]{Munzner2014Visualization}}
@@ -175,21 +175,26 @@ Die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten weisen sowohl 
 
 
 
-\subsection{Explorationsaufgaben und Aufgabenabstraktion}
+\subsection{Explorationsaufgaben und Aufgabenabstraktion (Why)}
 \label{subsec:explorationsaufgaben}
 
+
+\vspace{\baselineskip}
 
 Zusammenhang zwischen Daten, Nutzungszielen und Darstellungsformen; Übersetzung
 domänenspezifischer Fragen in abstrakte Aufgaben.
 
-\vspace{\baselineskip}
-
-\lipsum[2-3]
 
 
 
-\subsection{Das What–Why–How-Framework}
+
+
+\subsection{Visuelle Kodierung und Interaktion (How)}
 \label{subsec:what-why-how}
+
+
+An earlier version of the what–why–how framework was first presented as a paper [Brehmer and Munzner 13]
+https://ieeexplore.ieee.org/document/6634168 
 
 
 Zusammenhangzwischen Daten, Aufgaben sowie visueller Kodierung und Interaktion; Nutzen für
@@ -252,6 +257,13 @@ die Gestaltung und den Vergleich von Visualisierungen.
 
 \subsection{Evaluationsebenen und Vergleichskriterien}
 \label{subsec:evaluationsebenen}
+
+
+Für 2.5
+I first presented the four-level nested model of vis design as a paper [Munzner 09a] […]
+https://ieeexplore.ieee.org/document/5290695 
+
+
 
 \lipsum[2-3]
 
