@@ -56,7 +56,7 @@ Die beschriebenen Konzepte lassen sich alle gut auf den Anwendungskontext dieser
 
 Bei der Auswahl und Gestaltung von Visualisierungsverfahren sind sowohl die zugrundeliegenden Daten wichtig als auch die Aufgaben, die Nutzende mithilfe der Visualisierungen ausführen möchten. Aus diesem Grund ist es möglich, dass eine Visualisierungstechnik für eine bestimmte Aufgabe geeignet ist, während sie für eine andere Aufgabe mit derselben Datenmenge nicht so gut funktioniert~\citep[S.~11]{Munzner2014Visualization}.
 
-Ein relevanter Schritt ist deshalb die Abstraktion von Daten und Aufgaben. Konkrete Daten und Aufgaben müssen also zunächst in allgemeine Datentypen und Aufgabentypen übersetzt werden. In diesem Zusammenhang ist es auch wichtig zu prüfen, ob und wie die Rohdaten vor der Nutzung für die Visualisierung erst aufbereitet oder in ein passenderes Format umgewandelt werden müssen~\citep[S.~70--71]{Munzner2014Visualization}. 
+Ein relevanter Schritt ist deshalb die Abstraktion von Daten und Aufgaben. Konkrete Daten und Aufgaben müssen also zunächst in allgemeine Datentypen und Aufgabentypen übersetzt werden, um anhand dessen geeignete Visualisierungsverfahren auswählen und ausgestalten zu können. In diesem Zusammenhang ist es auch wichtig zu prüfen, ob und wie die Rohdaten vor der Nutzung für die Visualisierung erst aufbereitet oder in ein passenderes Format umgewandelt werden müssen~\citep[S.~70--71]{Munzner2014Visualization}. 
 
 Im Folgenden werden zunächst verschiedene Datensatz- und Attributtypen, sowie der Begriff der Hochdimensionalität betrachtet. Danach wird unter anderem auf die Abstraktion von Aufgaben und das What–Why–How-Framework eingegangen.     
 
@@ -65,9 +65,109 @@ Im Folgenden werden zunächst verschiedene Datensatz- und Attributtypen, sowie d
 \subsection{Datensatztypen, Attributtypen und Hochdimensionalität}
 \label{subsec:datensatztypen}
 
+Um allgemein einen guten Visualisierungsansatz entwickeln zu können, ist es wichtig zu verstehen welche Daten vorliegen und wie diese genau strukturiert sind. Es sind also  sowohl die Bedeutung als auch die abstrakte Struktur der Daten relevant~\citep[S.~21-23]{Munzner2014Visualization}.
+
+Nach \citet[S.~23-24]{Munzner2014Visualization} existieren fünf grundlegende Datentypen, deren Kombinationen unterschiedliche Datensatztypen bilden. Dazu gehören Datenobjekte (\textit{Items}), Attribute (\textit{Attributes}), Verbindungen (\textit{Links}), Positionen (\textit{Positions}) und Raster (\textit{Grids}). Ein Datenobjekt ist dabei eine einzelne betrachtete Einheit im Datensatz, während Attribute dann die Ausprägungen bzw. Eigenschaften dieses Datenpunkts sind. Verbindungen bilden wiederum Beziehungen zwischen Datenobjekten ab und Positionen sowie Raster sind besonders für die Beschreibung von räumlichen Daten relevant. 
+
+Anhand dieser Datentypen unterscheidet \citet[S.~24-25]{Munzner2014Visualization} zwischen vier grundlegenden Datensatztypen (Tabellen, Netzwerke/Bäume, Felder und Geometrien), die mit Beschreibung und Beispiel in~\cref{tab:datensatztypen} dargestellt sind. Weitere Möglichkeiten die hier nicht genauer ausgeführt werden sind Cluster, Sets und Listen.  
+
+\begin{table}[htbp]
+	\centering
+	\caption{Überblick über grundlegende Datensatztypen nach~\citet[S.~24-30]{Munzner2014Visualization}.}
+	\label{tab:datensatztypen}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}p{0.23\textwidth}
+			>{\raggedright\arraybackslash}X
+			>{\raggedright\arraybackslash}p{0.23\textwidth}
+		}
+		\toprule
+		\textbf{Datensatztyp} & \textbf{Beschreibung} & \textbf{Beispiel} \\
+		\midrule
+		Tabellen \newline
+		(\textit{Tables})
+		& Datenobjekte werden in Zeilen und ihre Attribute in Spalten
+		organisiert.
+		& Produktkatalog, Modulhandbuch \\
+		\addlinespace
+		
+		Netzwerke und Bäume \newline
+		(\textit{Networks and Trees})
+		& Datenobjekte werden als Knoten und deren Verbindungen als Kanten repräsentiert. Sowohl Knoten als auch Kanten können Attribute besitzen. Bäume bilden dabei hierarchische Strukturen ab.
+		& Soziale Netzwerke, Dateisysteme \\
+		\addlinespace
+		
+		Felder \newline
+		(\textit{Fields})
+		& Attributwerte sind räumlichen Positionen innerhalb eines
+		betrachteten Bereichs/Rasters zugeordnet.
+		& Temperaturverteilung \\
+		\addlinespace
+		
+		Geometrien \newline
+		(\textit{Geometry})
+		& Datenobjekte werden durch explizite räumliche Positionen beschrieben.
+		& Landesgrenzen, geografische Positionen \\
+		\bottomrule
+		\end{tabularx}
+\end{table}
+
+Da Tabellen im Kontext dieser Arbeit der relevante Datensatztyp sind, werden diese hier noch etwas genauer beschrieben: ...
+
+
 ...
 
-Wie bereitrs kurz in der Einleitung erwähnt, versteht man unter Hochdimensionalität ...
+
+
+Im weiteren Verlauf dieser Arbeit werden diese als \textit{multikategoriale Attribute} bezeichnet.
+
+
+\begin{table}[htbp]
+	\centering
+	\caption{Überblick über grundlegende Attributtypen in Anlehnung
+		an~\citet[S.~32]{Munzner2014Visualization}}
+	\label{tab:attributtypen}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}p{0.23\textwidth}
+			>{\raggedright\arraybackslash}X
+			>{\raggedright\arraybackslash}p{0.23\textwidth}
+		}
+		\toprule
+		\textbf{Attributtyp} & \textbf{Beschreibung} & \textbf{Beispiele} \\
+		\midrule
+		Kategorial, einwertig \newline
+		(\textit{Categorical})
+		& Einem Datenobjekt ist genau eine Kategorie zugeordnet.
+		Zwischen den Kategorien besteht keine natürliche Reihenfolge.
+		& Geburtsland, Dateityp \\
+		\addlinespace
+		
+		Kategorial, mehrwertig \newline
+		(\textit{Multi-valued categorical})
+		& Einem Datenobjekt können gleichzeitig mehrere Kategorien
+		ohne natürliche Reihenfolge zugeordnet sein.
+		& Filmgenres, Zutaten eines Rezepts \\
+		\addlinespace
+		
+		Ordinal \newline
+		(\textit{Ordinal})
+		& Werte besitzen eine natürliche Reihenfolge, die Abstände
+		zwischen ihnen sind jedoch nicht eindeutig interpretierbar.
+		& Kleidungsgröße, Film-Rangliste \\
+		\addlinespace
+		
+		Quantitativ \newline
+		(\textit{Quantitative})
+		& Numerische Werte, deren Abstände quantitativ
+		interpretiert werden können.
+		& Gewicht, Körpergröße \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
+Wie bereits kurz in der Einleitung angeführt, versteht man unter Hochdimensionalität ...
 
 
 \vspace{\baselineskip}
