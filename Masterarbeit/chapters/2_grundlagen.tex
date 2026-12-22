@@ -148,7 +148,7 @@ Ergänzend kann bei kategorialen Attributen zwischen einwertig und mehrwertig un
 		& Filmgenres, Zutaten eines Rezepts \\
 		\addlinespace
 		
-		Geordnet, ordinal (Ordinal) \newline
+		Geordnet, ordinal \newline
 		(\textit{Ordinal})
 		& Werte besitzen eine natürliche Reihenfolge, die Abstände
 		zwischen ihnen sind jedoch nicht eindeutig interpretierbar.
@@ -270,9 +270,12 @@ Zudem bietet dies die Möglichkeit einzelne Ziele getrennt zu betrachten, wodurc
 \end{table}
 
 
+
 Die beschriebenen Handlungen beziehen sich dabei jeweils auf ein Ziel. Diese Ziele beschrieben, welcher Aspekt der Daten für die Nutzenden von Interesse ist~\cite[S.~55]{Munzner2014Visualization}. Je nach Art der Daten und des konkreten Kontexts können das z. B. einzelne Attributwerte, bestimmte Verteilungen von Werten oder größere Zusammenhänge wie das Erkennen von Mustern sein. \cref{tab:ziele} bietet einen Überblick über solche möglichen Ziele.
 
-\begin{table}[htbp]
+
+
+\begin{table}[!ht]
 	\centering
 	\caption{Überblick über mögliche Ziele (\textit{Targets}) nach~\citet[S.~55--57]{Munzner2014Visualization}.}
 	\label{tab:ziele}
@@ -328,21 +331,17 @@ Die beschriebenen Handlungen beziehen sich dabei jeweils auf ein Ziel. Diese Zie
 \end{table}
 
 
-
-
-\vspace{\baselineskip}
-
-Zusammenhang zwischen Daten, Nutzungszielen und Darstellungsformen; Übersetzung
-domänenspezifischer Fragen in abstrakte Aufgaben.
-
-
-
+Im Zusammenhang mit visueller Exploration ist besonders das Gewinnen neuer Erkenntnisse (\textit{Discover}) relevant. Weil Nutzende zu Beginn der Exploration meist auch noch nicht wissen, wonach sie genau suchen, spielen vor allem die Suchhandlungen \textit{Browse} und \textit{Explore} eine großem Rolle. Im weiteren Verlauf können sich anhand gewonnenen Erkenntnisse auch konkretere Fragestellungen ergeben, beispielsweise im Zusammenhang mit der Betrachtung einzelner Ziel (\textit{Identify}) oder den Vergleich mehrerer (\textit{Compare}).
 
 
 
 \subsection{Visuelle Kodierung und Interaktion (How)}
 \label{subsec:what-why-how}
 
+
+
+
+\vspace{\baselineskip}
 
 An earlier version of the what–why–how framework was first presented as a paper [Brehmer and Munzner 13]
 https://ieeexplore.ieee.org/document/6634168 
@@ -353,6 +352,15 @@ die Gestaltung und den Vergleich von Visualisierungen.
 
 
 \lipsum[2-3]
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{figures/what-why-how.pdf}
+	\caption[What--Why--How-Framework]{Gesamtüberblick über das
+		What--Why--How-Framework mit Datenabstraktion anhand von Datensatz- und Attributtypen (\textit{What}), Aufgabenabstraktion anhand von Handlungen und Zielen (\textit{Why}) sowie Gestaltung von Visualisierungen durch visuelle Kodierung und Interaktion (\textit{How}) in Anlehnung an~\citet{Munzner2014Visualization}.}
+	\label{fig:what-why-how}
+\end{figure}
 
 
 
