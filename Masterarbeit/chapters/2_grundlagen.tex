@@ -14,7 +14,7 @@ Nach~\citet[S.~1]{Munzner2014Visualization} versteht man unter Visualisierung di
 
 Ergänzend heben~\citet{KeimChallenges2006} die Bedeutung von Interaktivität hervor und definieren Informationsvisualisierung als die Vermittlung von abstrakten, handlungsrelevanten Daten mithilfe von interaktiven visuellen Schnittstellen. Interaktion ist insbesondere deshalb relevant, da mit steigender Komplexität und der Größe von Datensätzen sowohl die menschliche Wahrnehmung als auch die Darstellungsmöglichkeiten von Anzeigegeräten an ihre Grenze stoßen. Durch Interaktion ist es beispielsweise möglich,  die aktuelle Ansicht zu wechseln oder eine Betrachtung auf verschiedenen Detailebenen zu ermöglichen \citep[S.~9]{Munzner2014Visualization}.
 
-Ziel und Zweck von Visualisierungen ist es dabei Daten für Menschen besser "lesbar" zu machen. Visualisierungen ermöglichen es nämlich, Daten auch dann analysieren zu können, wenn im Vorfeld nicht klar ist, welche Fragen gestellt werden müssen und somit eher vage Analyseaufgaben vorliegt. Dabei wird das menschliche visuelle System zur Mustererkennung genutzt, um so die menschlichen Fähigkeiten bei der Analyse der Daten zu erweitern. Dem konträr gegenüber stehen klar definierten Fragestellungen, die häufig durch rein computergestützte Verfahren aus dem Bereich der Statistik oder Machine Learning übernommen werden können \citep[S.~2-3]{Munzner2014Visualization}.  
+Ziel und Zweck von Visualisierungen ist es dabei Daten für Menschen besser "lesbar" zu machen. Visualisierungen ermöglichen es nämlich, Daten auch dann analysieren zu können, wenn im Vorfeld nicht klar ist, welche Fragen gestellt werden müssen und somit eher vage Analyseaufgaben vorliegt. Dabei wird das menschliche visuelle System zur Mustererkennung genutzt, um so die menschlichen Fähigkeiten bei der Analyse der Daten zu erweitern. Dem konträr gegenüber stehen klar definierten Fragestellungen, die häufig durch rein computergestützte Verfahren aus dem Bereich der Statistik oder Machine Learning übernommen werden können \citep[S.~2--3]{Munzner2014Visualization}.  
 
 Visualisierungen sind insbesondere auch dann effektiv, wenn eine detaillierte Betrachtung der Datenstruktur mehr wertvolle Erkenntnisse liefert als eine rein statistische Auswertung. Ein klassisches Beispiel ist hier das Anscombe-Quartett: Es besteht aus vier Datensätze mit identischen Mittelwerten, Varianzen und Korrelationen, deren offensichtlich unterschiedliche Struktur sich aber erst mithilfe von Informationsvisualisierungen in Form einer Punktwolke zeigt (siehe ~\cref{fig:anscombe}) \citetext{\citealp[S.~7--9]{Munzner2014Visualization}; \citealp{AnscombeGraphs1973}}. 
 
@@ -51,29 +51,29 @@ Die beschriebenen Konzepte lassen sich alle gut auf den Anwendungskontext dieser
 % ------------------------------------------------------------
 % Daten- und Aufgabenabstraktion
 % ------------------------------------------------------------
-\section{Daten- und Aufgabenabstraktion im What–Why–How-Framework}
+\section{Grundlagen des Visualisierungsdesigns}
 \label{sec:daten-aufgaben-abstarktion}
 
 Bei der Auswahl und Gestaltung von Visualisierungsverfahren sind sowohl die zugrundeliegenden Daten wichtig als auch die Aufgaben, die Nutzende mithilfe der Visualisierungen ausführen möchten. Aus diesem Grund ist es möglich, dass eine Visualisierungstechnik für eine bestimmte Aufgabe geeignet ist, während sie für eine andere Aufgabe mit derselben Datenmenge nicht so gut funktioniert~\citep[S.~11]{Munzner2014Visualization}.
 
 Ein relevanter Schritt ist deshalb die Abstraktion von Daten und Aufgaben. Konkrete Daten und Aufgaben müssen also zunächst in allgemeine Datentypen und Aufgabentypen übersetzt werden, um anhand dessen geeignete Visualisierungsverfahren auswählen und ausgestalten zu können. In diesem Zusammenhang ist es auch wichtig zu prüfen, ob und wie die Rohdaten vor der Nutzung für die Visualisierung erst aufbereitet oder in ein passenderes Format umgewandelt werden müssen~\citep[S.~70--71]{Munzner2014Visualization}. 
 
-Die Gliederung dieses Abschnitts orientiert sich am What–Why–How-Framework nach Munzner, das in~\cref{subsec:what-why-how} näher erläutert wird. Dabei werden im Folgenden zunächst verschiedene Datensatz- und Attributtypen, sowie der Begriff der Hochdimensionalität betrachtet. Danach wird unter anderem auf die Abstraktion von Aufgaben und das What–Why–How-Framework eingegangen.     
-
+Die Gliederung dieses Abschnitts orientiert sich am What–Why–How-Framework nach Munzner, das in seiner Gesamtheit in~\cref{subsec:what-why-how} näher erläutert wird.
+Zunächst werden im Bezug auf Datenabstraktion (What) verschiedene Datensatz- und Attributtypen, sowie der Begriff der Hochdimensionalität betrachtet. Danach wird Aufgabenabstraktion (Why) unter besonderer Berücksichtigung von Explorationsaufgaben beschrieben. Abschließend wird auf visuelle Kodierung und Interaktion (How) eingegangen und die drei Bestandteile des Frameworks werden zusammengeführt.
 
 
 \subsection{Datensatztypen, Attributtypen und Hochdimensionalität (What)}
 \label{subsec:datensatztypen}
 
-Um allgemein einen guten Visualisierungsansatz entwickeln zu können, ist es wichtig zu verstehen welche Daten vorliegen und wie diese genau strukturiert sind. Es sind also  sowohl die Bedeutung als auch die abstrakte Struktur der Daten relevant~\citep[S.~21-23]{Munzner2014Visualization}.
+Um allgemein einen guten Visualisierungsansatz entwickeln zu können, ist es wichtig zu verstehen welche Daten vorliegen und wie diese genau strukturiert sind. Es sind also  sowohl die Bedeutung als auch die abstrakte Struktur der Daten relevant~\citep[S.~21--23]{Munzner2014Visualization}.
 
-Nach \citet[S.~23-24]{Munzner2014Visualization} existieren fünf grundlegende \textbf{Datentypen}, deren Kombinationen unterschiedliche Datensatztypen bilden. Dazu gehören Datenobjekte (\textit{Items}), Attribute (\textit{Attributes}), Verbindungen (\textit{Links}), Positionen (\textit{Positions}) und Raster (\textit{Grids}). Ein Datenobjekt ist dabei eine einzelne betrachtete Einheit im Datensatz, während Attribute dann die Ausprägungen bzw. Eigenschaften dieses Datenpunkts sind. Verbindungen bilden wiederum Beziehungen zwischen Datenobjekten ab und Positionen sowie Raster sind besonders für die Beschreibung von räumlichen Daten relevant. 
+Nach \citet[S.~23--24]{Munzner2014Visualization} existieren fünf grundlegende \textbf{Datentypen}, deren Kombinationen unterschiedliche Datensatztypen bilden. Dazu gehören Datenobjekte (\textit{Items}), Attribute (\textit{Attributes}), Verbindungen (\textit{Links}), Positionen (\textit{Positions}) und Raster (\textit{Grids}). Ein Datenobjekt ist dabei eine einzelne betrachtete Einheit im Datensatz, während Attribute dann die Ausprägungen bzw. Eigenschaften dieses Datenpunkts sind. Verbindungen bilden wiederum Beziehungen zwischen Datenobjekten ab und Positionen sowie Raster sind besonders für die Beschreibung von räumlichen Daten relevant. 
 
-Anhand dieser Datentypen unterscheidet \citet[S.~24-25]{Munzner2014Visualization} zwischen vier grundlegenden \textbf{Datensatztypen} (Tabellen, Netzwerke/Bäume, Felder und Geometrien), die mit Beschreibung und Beispiel in~\cref{tab:datensatztypen} dargestellt sind. Weitere Möglichkeiten die hier nicht genauer ausgeführt werden sind Cluster, Sets und Listen.  
+Anhand dieser Datentypen unterscheidet \citet[S.~24--25]{Munzner2014Visualization} zwischen vier grundlegenden \textbf{Datensatztypen} (Tabellen, Netzwerke/Bäume, Felder und Geometrien), die mit Beschreibung und Beispiel in~\cref{tab:datensatztypen} dargestellt sind. Weitere Möglichkeiten die hier nicht genauer ausgeführt werden sind Cluster, Sets und Listen.  
 
-\begin{table}[!htbp]
+\begin{table}[htbp]
 	\centering
-	\caption{Überblick über grundlegende Datensatztypen nach~\citet[S.~24-30]{Munzner2014Visualization}.}
+	\caption{Überblick über grundlegende Datensatztypen nach~\citet[S.~24--30]{Munzner2014Visualization}.}
 	\label{tab:datensatztypen}
 	\renewcommand{\arraystretch}{1.3}
 	\begin{tabularx}{\textwidth}{
@@ -116,14 +116,14 @@ Im Hinblick auf die Betrachtung der Datensatztypen ist klar zwischen der tatsäc
 
 Standardmäßig liegen Datensätze für Visualisierungen in Form einer statischen Datei vor. Zusätzlich existieren auch sogenannte dynamische Datenströme, die hier jedoch nicht weiterführend betrachtet werden sollen \citep[S.~31]{Munzner2014Visualization}.
 
-Bei den \textbf{Attributen}, die ein Datenobjekt beschreiben, unterscheidet~\citet[S.~31-33]{Munzner2014Visualization} zwischen kategorialen und geordneten Attributen, wobei bei sich letztere wiederum in ordinal und quantitativ unterteilen lassen. Zudem können diese geordneten Daten geradlinig von einem Minimum bis zu einem Maximum verlaufen (\textit{Sequential}), von einem neutralen Mittelpunkt aus in zwei entgegengesetzte Richtungen gehen (\textit{Diverging}) oder zyklisch angeordnet sein (\textit{Cyclic}).
+Bei den \textbf{Attributen}, die ein Datenobjekt beschreiben, unterscheidet~\citet[S.~31--33]{Munzner2014Visualization} zwischen kategorialen und geordneten Attributen, wobei bei sich letztere wiederum in ordinal und quantitativ unterteilen lassen. Zudem können diese geordneten Daten geradlinig von einem Minimum bis zu einem Maximum verlaufen (\textit{Sequential}), von einem neutralen Mittelpunkt aus in zwei entgegengesetzte Richtungen gehen (\textit{Diverging}) oder zyklisch angeordnet sein (\textit{Cyclic}).
 
 Ergänzend kann bei kategorialen Attributen zwischen einwertig und mehrwertig unterschieden werden. Bei mehrwertigen kategorialen Attributen kann ein Datenobjekt gleichzeitig zu mehreren Kategorien zugeordnet sein \citep{YalcinAggreSet2016}. Diese Unterscheidung ist für die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten relevant. \cref{tab:attributtypen} fasst die ergänzten Attributtypen übersichtlich zusammen. Im weiteren Verlauf dieser Arbeit werden mehrwertige kategoriale Attribute als \textit{multikategoriale Attribute} bezeichnet, einwertige kategoriale Attribute wiederum vereinfacht als \textit{kategoriale Attribute}.
 
-\begin{table}[!htbp]
+\begin{table}[htbp]
 	\centering
 	\caption{Überblick über grundlegende Attributtypen in Anlehnung
-		an~\citet[S.~31-33]{Munzner2014Visualization}}
+		an~\citet[S.~31--33]{Munzner2014Visualization}}
 	\label{tab:attributtypen}
 	\renewcommand{\arraystretch}{1.3}
 	\begin{tabularx}{\textwidth}{
@@ -175,8 +175,159 @@ Die im Rahmen dieser Masterarbeit betrachteten Modulhandbuchdaten weisen sowohl 
 
 
 
-\subsection{Explorationsaufgaben und Aufgabenabstraktion (Why)}
+\subsection{Aufgabenabstraktion und Explorationsaufgaben (Why)}
 \label{subsec:explorationsaufgaben}
+
+Im nächsten Schritt stellt sich die Frage, warum ein Visualisierungstool überhaupt genutzt wird. Hierbei unterscheidet~\citet[S.~43--44]{Munzner2014Visualization} zwischen Handlungen (\textit{Actions}), die sich auf drei unterschiedlichen Ebenen beschrieben lassen, und den Zielen (\textit{Targets}) dieser Handlungen. 
+
+Aufgaben werden im Rahmen dieser Aufgabenabstraktion in allgemeine abstrakte Begriffe übersetzt. Dabei werden Verben für die Handlungen und Substantive für deren Ziele genutzt. Dadurch soll eine Vergleichbarkeit über Fachgebiete hinweg ermöglicht werden. 
+Zudem bietet dies die Möglichkeit einzelne Ziele getrennt zu betrachten, wodurch gezielter beurteilt werden kann, wie gut eine bestimmte Visualisierungstechnik das Erreichen des Ziels wirklich unterstützt. Aufgabenabstraktion kann zudem aufzeigen, ob und in welcher Form die ursprünglichen Daten aufbereitet werden sollten~\citep[S.~43--44]{Munzner2014Visualization}.
+
+\cref{tab:handlungsebenen} bietet einen Überblick über die erwähnten drei Handlungsebenen und die zugehörigen Handlungen mit entsprechender Beschreibung. Dabei sind die Handlungsebenen unabhängig voneinander und können für die Beschreibung von Aufgaben miteinander kombiniert werden (was auch als sinnvoll hervorgehoben wird) \citep[S.~45]{Munzner2014Visualization}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Überblick über die Handlungsebenen und zugehörigen
+		Handlungen (\textit{Actions}) nach~\citet[S-~45--55]{Munzner2014Visualization}}
+	\label{tab:handlungsebenen}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}p{0.12\textwidth}
+			>{\raggedright\arraybackslash}p{0.28\textwidth}
+			>{\raggedright\arraybackslash}p{0.15\textwidth}
+			>{\raggedright\arraybackslash}X
+		}
+		\toprule
+		\textbf{Ebene} &
+		\textbf{Einordnung} &
+		\textbf{Handlung} &
+		\textbf{Beschreibung} \\
+		\midrule
+		
+		\multirow[t]{6}{=}{\textit{Analyze}}
+		& \multirow[t]{6}{=}{\raggedright
+			Beschreibt die übergeordnete Absicht bei der Nutzung einer Visualisierung. Man unterscheidet zwischen der Nutzung bestehender Informationen (\textit{Consume}, erste drei Handlungen) und dem Erzeugen neuer Informationen (\textit{Produce}, letzte drei Handlungen).}
+		& \textit{Discover}
+		& Neue Erkenntnisse gewinnen oder Hypothesen überprüfen \\
+		\addlinespace
+		
+		& & \textit{Present}
+		& Bekannte Informationen vermitteln \\
+		\addlinespace
+		
+		& & \textit{Enjoy}
+		& Informationen aus persönlichem Interesse betrachten \\
+		\addlinespace
+		
+		& & \textit{Annotate}
+		& Daten mit Anmerkungen versehen \\
+		\addlinespace
+		
+		& & \textit{Record}
+		& Ergebnisse oder Bearbeitungsschritte festhalten \\
+		\addlinespace
+		
+		& & \textit{Derive}
+		& Neue Daten aus bestehenden Daten ableiten \\
+		\midrule
+		
+		\multirow[t]{4}{=}{\textit{Search}}
+		& \multirow[t]{4}{=}{\raggedright
+			Beschreibt die Art der Suche in Abhängigkeit davon,
+			ob das Suchziel und dessen Position bekannt sind.}
+		& \textit{Lookup}
+		& Bekanntes Ziel an bekannter Position nachschlagen \\
+		\addlinespace
+		
+		& & \textit{Locate}
+		& Bekanntes Ziel an unbekannter Position lokalisieren \\
+		\addlinespace
+		
+		& & \textit{Browse}
+		& Unbekanntes Ziel in einem bekannten Bereich suchen \\
+		\addlinespace
+		
+		& & \textit{Explore}
+		& Unbekanntes Ziel in einem unbekannten Bereich suchen \\
+		\midrule
+		
+		\multirow[t]{3}{=}{\textit{Query}}
+		& \multirow[t]{3}{=}{\raggedright
+			Beschreibt wie viele Ziele
+			gleichzeitig einbezogen werden.}
+		& \textit{Identify}
+		& Ein einzelnes Ziel identifizieren \\
+		\addlinespace
+		
+		& & \textit{Compare}
+		& Mehrere Ziele vergleichen \\
+		\addlinespace
+		
+		& & \textit{Summarize}
+		& Alle Ziele zusammenfassend betrachten \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
+Die beschriebenen Handlungen beziehen sich dabei jeweils auf ein Ziel. Diese Ziele beschrieben, welcher Aspekt der Daten für die Nutzenden von Interesse ist~\cite[S.~55]{Munzner2014Visualization}. Je nach Art der Daten und des konkreten Kontexts können das z. B. einzelne Attributwerte, bestimmte Verteilungen von Werten oder größere Zusammenhänge wie das Erkennen von Mustern sein. \cref{tab:ziele} bietet einen Überblick über solche möglichen Ziele.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Überblick über mögliche Ziele (\textit{Targets}) nach~\citet[S.~55--57]{Munzner2014Visualization}.}
+	\label{tab:ziele}
+	\renewcommand{\arraystretch}{1.2}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}p{0.25\textwidth}
+			>{\raggedright\arraybackslash}p{0.21\textwidth}
+			>{\raggedright\arraybackslash}X
+		}
+		\toprule
+		\textbf{Bezug} & \textbf{Ziel} & \textbf{Betrachteter Aspekt der Daten} \\
+		\midrule
+		
+		\multirow[t]{3}{=}{Alle Daten\\\textit{(All Data)}}
+		& \textit{Trends}
+		& Übergeordnete Muster \\
+		& \textit{Outliers}
+		& Abweichungen von erkennbaren Mustern \\
+		& \textit{Features}
+		& Aufgabenspezifisch relevante Strukturen \\
+		\midrule
+		
+		\multirow[t]{3}{=}{Einzelnes Attribut\\\textit{(One Attribute)}}
+		& \textit{Individual Value}
+		& Einzelner Attributwert \\
+		& \textit{Extremes}
+		& Minimal- und Maximalwerte \\
+		& \textit{Distribution}
+		& Verteilung der Attributwerte \\
+		\midrule
+		
+		\multirow[t]{3}{=}{Mehrere Attribute\\\textit{(Many Attributes)}}
+		& \textit{Dependency}
+		& Abhängigkeiten zwischen Attributen \\
+		& \textit{Correlation}
+		& Statistische Zusammenhänge zwischen Attributen \\
+		& \textit{Similarity}
+		& Ähnlichkeiten zwischen Attributen \\
+		\midrule
+		
+		\multirow[t]{2}{=}{Netzwerkdaten\\\textit{(Network Data)}}
+		& \textit{Topology}
+		& Struktur der Verbindungen zwischen Datenobjekten \\
+		& \textit{Paths}
+		& Verbindungspfade zwischen Datenobjekten \\
+		\midrule
+		
+		Räumliche Daten\newline\textit{(Spatial Data)}
+		& \textit{Shape}
+		& Räumliche Form von Datenobjekten \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+
 
 
 \vspace{\baselineskip}
