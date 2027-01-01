@@ -384,14 +384,16 @@ Im Rahmen dieser Masterarbeit dient das Framework als Grundlage für die Anforde
 
 Ausgangspunkt sind die Rohdaten (\textit{Source Data}), die initial verarbeitet werden müssen und in unterschiedlichen Formen vorliegen können (z. B. als Tabellen oder unstrukturierte Texte). Im Rahmen der Datentransformation (\textit{Data Transformation}), werden die Daten in eine strukturierte Form umgewandelt, die leichter visuell darstellbar ist. Dies beinhaltet das Bereinigen von fehlerhaften oder fehlenden Daten und die Gewinnung weiterer Werte und Strukturen aus den Daten. Dabei können auch Informationen verloren gehen~\citep[S.~17, 21]{CardReadings1999}.
 
+Dabei ist auch relevant, welchen Typ die jeweiligen Attributwerte der Daten besitzen (siehe~\cref{subsec:datensatztypen}). Denn viele der verbreiteten Visualisierungsverfahren für hochdimensionale Daten sind auf die Darstellung von numerischen Werten ausgelegt. Dadurch kann es bei der Verwendung kategorialer Daten vorkommen, dass mehrere Datenpunkte übereinander liegen, da sie identische Attributwerte besitzen. Als Beispiel für Datentransformation ist hier Dimensionsreduktion zu nennen, bei der die Anzahl an Dimensionen eines Datensatzes Reduziert wird, während wichtige Strukturen erhalten bleiben sollen~\citep{LiuVisualizing2017}. Eine genauere Beschreibung für Dimensionsreduktion folgt in \cref{subsec:dimensionsreduktion}. 
+
+Im nächsten Schritt bei der visuellen Abbildung (\textit{Visual Mapping}) werden die Ergebnisse der vorherigen Datentransformation in eine visuelle Struktur überführt, die im Anschluss für das Rendering der Darstellung genutzt werden kann. ...
 
 
-was schließt Datatransformation alles ein ...
-
-Ein beispiel für \textit{Data Transformation} ist Dimensionsreduktion, bei der ... Eine genauere beschriebung hiezu in \cref{subsec:dimensionsreduktion} zu finden ...
 
 
+Ansichtstransformationen (\textit{View Transformation})
 
+Nutzerinteraktion (\textit{User Interaction})
 
 \vspace{\baselineskip}
 
